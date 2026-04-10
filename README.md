@@ -228,6 +228,7 @@
 - [claude-code-statusline](https://github.com/rz1989s/claude-code-statusline) by [rz1989s](https://github.com/rz1989s) - Enhanced 4-line statusline for Claude Code with themes, cost tracking, and MCP server monitoring.
 - [claude-powerline](https://github.com/Owloops/claude-powerline) by [Owloops](https://github.com/Owloops) - A vim-style powerline statusline for Claude Code with real-time usage tracking, git integration, custom themes, and more.
 - [claudia-statusline](https://github.com/hagan/claudia-statusline) by [Hagan Franks](https://github.com/hagan) - High-performance Rust-based statusline for Claude Code with persistent stats tracking, progress bars, and optional cloud sync. Features SQLite-first persistence, git integration, context progress bars, burn rate calculation, XDG-compliant with theme support (dark/light, NO_COLOR).
+- [codachi](https://github.com/vincent-k2026/codachi) by [vincent-k2026](https://github.com/vincent-k2026) - ASCII pet statusline that shows context burn rate and predicts minutes until full. Reacts to tests, builds, and git operations via PostToolExecution hooks. Zero dependencies, `npx codachi init` to set up.
 
 <br>
 
